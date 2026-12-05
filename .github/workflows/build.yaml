@@ -47,7 +47,7 @@ jobs:
           READER_TOKEN: ${{ secrets.READER_TOKEN }}
           SERVICE_NAME: ${{ inputs.service_name }}
         run: './gradlew "${SERVICE_NAME}:test" "${SERVICE_NAME}:installDist"'
-      - uses: "nais/docker-build-push@dd7421d5068057a020ca46ead966c26190c516b1" # v0
+      - uses: "nais/docker-build-push@3e42fae6ac1ea2bd479af6e343f711cc0a47f6ef" # v0
         if: github.ref == 'refs/heads/main'
         id: docker-build-push
         with:
