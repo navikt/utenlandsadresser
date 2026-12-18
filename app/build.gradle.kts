@@ -172,7 +172,7 @@ dependencies {
     implementation("com.auth0:jwks-rsa:0.24.2")
 
     // Nav
-    implementation("no.nav.pdl.libs:contract-pdl-avro:20")
+    implementation("no.nav.pdl.libs:contract-pdl-avro:21")
 
     // Testing Additional
     val kotestVersion = libs.versions.kotest.get()
