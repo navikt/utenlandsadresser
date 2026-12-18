@@ -1,7 +1,7 @@
 [versions]
 # Shared versions (used in multiple modules)
 ktor = "3.6.2"
-hoplite = "3.0.7"
+hoplite = "3.0.8"
 kotest = "6.2.7"
 kotlinxSerialization = "1.13.0"
 graphqlKotlin = "11.1.0"
