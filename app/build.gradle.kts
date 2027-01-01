@@ -189,7 +189,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers:$testcontainersVersion")
 
     // Wiremock
-    val wiremock = "3.13.2"
+    val wiremock = "3.13.3"
     testImplementation("org.wiremock:wiremock:$wiremock")
     testImplementation("org.wiremock:wiremock-standalone:$wiremock")
     testImplementation("com.marcinziolo:kotlin-wiremock:2.1.1") {
